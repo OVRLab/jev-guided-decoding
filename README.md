@@ -11,7 +11,7 @@ Granite 4.0–1B, Jev and a strict margin greater than 0.05.
 
 | Goal | Open |
 | --- | --- |
-| Read the paper | [arXiv paper](https://arxiv.org/pdf/2612.48651v1) |
+| Read the paper | [Latest arXiv paper](https://arxiv.org/pdf/2612.48651) |
 | Try SAR on your own prompt | [Standalone runner](releases/granite-jev-1b-sampling/README.md) · [Hugging Face](https://huggingface.co/OVRLab/granite-jev-1b-sampling) |
 | Check the reported results | [Paper and reproduction package](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification) |
 | Find the exact study code | Source snapshots below |
@@ -42,7 +42,9 @@ runner demonstrates the policy; it is not the full benchmark harness.
 
 ## Versions and scope
 
-This repository is the focused public companion to the December 2026 arXiv paper.
+This repository contains the reproducibility artifacts for arXiv v1 (December
+2026). The paper link above opens the current arXiv version; these study artifacts
+remain tied to v1 until a separately identified release is provided.
 Its fresh publication history contains the paper artifacts. Older Git commit URLs
 from historical release documentation refer to the original working repository;
 use the source-snapshot mapping above to retrieve the corresponding scientific
