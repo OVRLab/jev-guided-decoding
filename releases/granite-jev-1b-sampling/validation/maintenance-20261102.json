@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-02",
+  "scope": "documentation-and-dependency-minimums maintenance",
+  "source_base_commit": "5eeaacd09033362823d014773067dc900a696906",
+  "previous_hf_revision": "5f85775870e1dabe060698d5c5f1506a138f6b06",
+  "unchanged_file_sha256": {
+    "run_sampling.py": "08b63266a2bd0b8f5e9907771626fa1527f49c4191ed46b45c37d632fc748833",
+    "runtime.py": "bba0bf8d06eb906774a8adfb18430467d4f5182e5d0dcd9f86f3d0dc759c0f4b",
+    "_client/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "_client/jev.py": "0babcd7adfbfd329092dee418679718ff5e281b0a5365ea5479f506fb0aa252e",
+    "_client/types.py": "20e5af7f3f5c65e9e6293a949693f503e54eccc1c9ebade4d6cef0b2639650b1",
+    "source_manifest.json": "1ff430aba1a3cd4a194cdfb278701457c963bee33dc66137fd7b024b56007bfe",
+    "validation/release-smoke.json": "e632a7df8125c6a5c1047a8e1443588c699fff79c05542b06e5dc6db9aeadd24",
+    "validation/release-e2e.json": "4040a30deafa507e87151e813800d172991939a69e8633e35883d4abc8a9993c"
+  },
+  "real_model_inference_performed": false,
+  "live_jev_calls": 0,
+  "gpu_allocations": 0,
+  "new_weights": false,
+  "checks_status": "passed",
+  "python_version": "3.12.13",
+  "platform": "Darwin",
+  "checks": {
+    "offline_sampling_release_tests": {
+      "passed": 75,
+      "skipped": 15,
+      "skip_scope": "optional inference dependencies not installed"
+    },
+    "offline_full_source_suite": {
+      "passed": 1346,
+      "skipped": 169,
+      "skip_scope": "optional inference dependencies not installed"
+    },
+    "guidance_checker_passed": true,
+    "ruff_lint_passed": true,
+    "ruff_format_passed": true,
+    "source_and_wheel_build_passed": true,
+    "python_312_requirements_resolved": true,
+    "artifact_integrity_passed": true,
+    "previous_hf_manifest_verified_anonymously": true
+  },
+  "limits": [
+    "No model inference or live-provider call was repeated.",
+    "Updated certifi/filelock constraints resolve; inference dependencies were not installed or numerically revalidated.",
+    "Historical real-model receipts describe their original October environment."
+  ],
+  "verification_log_sha256": {
+    "release-tests.log": "1efc1a1650c2eb79dc405793b94224f9b466bac812980fb799abdade519d6b9d",
+    "full-tests.log": "569cdc66dfddde4ab8dc1a98da2c6014a1bafeb8401d120d02a53ffdeb07c45f",
+    "build.log": "27692f94503cde9840c972a63859570f8fe70e0577f4cc6f6174d06eac8a644e",
+    "resolve.log": "99b42545670d7064b41ddbc0d900a08988cb0b56c8c6d1992217ca1cb36d5d78"
+  }
+}

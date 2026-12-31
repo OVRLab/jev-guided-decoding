@@ -1,0 +1,28 @@
+{
+  "base_model": "ibm-granite/granite-4.0-1b",
+  "base_revision": "6a7381ba1f54d684ff508d991aeb7dc580157103",
+  "files": {
+    "LICENSE": "c758d4f7878f1d7bc304c083b9fe1a7392933e5cd7fc9fe641f266c14c93978b",
+    "NOTICE.md": "9536fa2f6c4051093a1b1126ffaaee528d2a5324f12f15fd6cba9a5a9b0b99cc",
+    "README.md": "98902becd9ce2e43c3a0c209680168445efc44f3aefdeecc4f51bacabf1e1dc9",
+    "RESULTS.md": "e8773ad3455c5df2056a0be6d4c78fd20cef3782dcb05f5871bfff51a21d304a",
+    "SECURITY.md": "40dcaf77625a2b59209c80118524aeb20c9aa5d0f9a30885ff2348bea7086f40",
+    "VALIDATION.md": "1606153d9c53c3e55363469c9b0360a2ddf6bc06aad1a4d147a70babca91c8a3",
+    "_client/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "_client/jev.py": "0babcd7adfbfd329092dee418679718ff5e281b0a5365ea5479f506fb0aa252e",
+    "_client/types.py": "20e5af7f3f5c65e9e6293a949693f503e54eccc1c9ebade4d6cef0b2639650b1",
+    "example.json": "41183c6e3b669411f3bd24de7282509cf8d484021dbc1cc62c305c1a53f28603",
+    "requirements.txt": "04e5e1864860ac6704d61b27b035525df34ef47465f180ea303ea95a6c85ecef",
+    "run_sampling.py": "08b63266a2bd0b8f5e9907771626fa1527f49c4191ed46b45c37d632fc748833",
+    "runtime.py": "bba0bf8d06eb906774a8adfb18430467d4f5182e5d0dcd9f86f3d0dc759c0f4b",
+    "source_manifest.json": "1ff430aba1a3cd4a194cdfb278701457c963bee33dc66137fd7b024b56007bfe",
+    "validation/maintenance-20261102.json": "8e82555cc30387d2444f0898f9f6a9b5881bf7cc7ca9d2d0ec526e1e606a03a6",
+    "validation/maintenance-20261106.json": "6729f1af34baf9f0c4a7e1ab87b67b335dab941affc57c9b3a50d8639ed00386",
+    "validation/release-e2e.json": "4040a30deafa507e87151e813800d172991939a69e8633e35883d4abc8a9993c",
+    "validation/release-smoke.json": "e632a7df8125c6a5c1047a8e1443588c699fff79c05542b06e5dc6db9aeadd24"
+  },
+  "format_version": 1,
+  "new_weights": false,
+  "policy": "r51-native-plus-one-sample-strict-margin-0.05",
+  "verifier": "jev-1.13.0"
+}

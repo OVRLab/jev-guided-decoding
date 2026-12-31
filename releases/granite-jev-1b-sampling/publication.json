@@ -1,0 +1,44 @@
+{
+  "repo_id": "OVRLab/granite-jev-1b-sampling",
+  "revision": "d232f82a53756e1fcec6558d2a9517c39cb511df",
+  "installation_revision": "a9084b0bccc3a5fa6e72e062c9969e1a13d927c9",
+  "previous_main": "6bbde3eaa58f44efc8f180d636e6e28f8383bce5",
+  "release_kind": "Curated publication documentation; runtime unchanged",
+  "paper_url": "https://arxiv.org/abs/2612.48651",
+  "paper_title": "Selective Answer Replacement in Frozen Language Models",
+  "authors": [
+    "Jubba Smail",
+    "Massa Baali"
+  ],
+  "public": true,
+  "anonymous_download_verified": true,
+  "inventory_verified": true,
+  "downloaded_runner_integrity_verified": true,
+  "anonymous_installation_verified": true,
+  "paper_cited_artifact_revision": "57ff50e231ab83c947aa0e94c73c1a94f990820d",
+  "paper_cited_revision_preserved": true,
+  "changed_artifact_paths": [
+    "README.md",
+    "RESULTS.md",
+    "SECURITY.md",
+    "SHA256SUMS",
+    "VALIDATION.md",
+    "artifact_manifest.json"
+  ],
+  "artifact_manifest_sha256": "8cc32cc7dc957d7ae57b116a7882a6afd8938c89de031b65e6fa5bf79eda7e2d",
+  "runtime_sources_unchanged": true,
+  "dependency_requirements_unchanged": true,
+  "historical_validation_unchanged": true,
+  "new_weights": false,
+  "real_model_inference_performed": false,
+  "live_jev_calls": 0,
+  "numerical_reproduction": {
+    "scientific_tests_passed": 321,
+    "manuscript_numeric_cells_checked": 3214,
+    "main_pages": 38,
+    "supplement_pages": 14,
+    "scope": "Saved outcomes and manuscript build; not fresh inference or regrading"
+  },
+  "study_snapshot_integrity_and_import_checks_passed": 6,
+  "historical_git_commit_policy": "Original commits identify curated source snapshots; they are not commits in the new public repositories."
+}

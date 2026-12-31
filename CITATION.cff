@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the accompanying paper."
+type: software
+title: "Selective Answer Replacement in Frozen Language Models — research code"
+authors:
+  - family-names: Smail
+    given-names: Jubba
+  - family-names: Baali
+    given-names: Massa
+repository-code: "https://github.com/OVRLab/jev-guided-decoding"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Selective Answer Replacement in Frozen Language Models"
+  authors:
+    - family-names: Smail
+      given-names: Jubba
+    - family-names: Baali
+      given-names: Massa
+  journal: arXiv
+  year: 2026
+  url: "https://arxiv.org/abs/2612.48651"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.48651"

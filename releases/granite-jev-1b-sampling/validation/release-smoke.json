@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "dtype": "float32",
+  "policy_seed_payload_parity": true,
+  "generation": [
+    {
+      "mode": "native",
+      "tokens": 2,
+      "exact_token_parity": true,
+      "text_sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+    },
+    {
+      "mode": "sample",
+      "tokens": 2,
+      "exact_token_parity": true,
+      "text_sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+    }
+  ],
+  "backbone_unchanged": true,
+  "live_authored_calls": 1,
+  "live_model": "jev-1.13.0",
+  "input_tokens": 556,
+  "output_tokens": 40,
+  "environment": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "httpx": "0.28.1",
+    "numpy": "2.5.3"
+  },
+  "elapsed_seconds": 20.630430670978967,
+  "limitations": [
+    "Authored integration fixture, not quality evaluation",
+    "CPU parity only; no cross-device equality claim"
+  ]
+}

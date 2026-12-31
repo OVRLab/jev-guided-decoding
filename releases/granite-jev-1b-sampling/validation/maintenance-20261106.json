@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-06",
+  "scope": "documentation and audited-evidence refresh",
+  "checks_status": "passed",
+  "source_base_commit": "a2e7490d54eca5b54345818065682e604c2c268a",
+  "paper_commit": "6b6915eebaf7316907dcebd8935b682fb03111ec",
+  "previous_hf_artifact_revision": "d58e387076e583df79c5ed620d5af9c9068c08be",
+  "previous_hf_main_revision": "1d5752d884114aaf69fd2f9899174e6ee34719f5",
+  "unchanged_file_sha256": {
+    "run_sampling.py": "08b63266a2bd0b8f5e9907771626fa1527f49c4191ed46b45c37d632fc748833",
+    "runtime.py": "bba0bf8d06eb906774a8adfb18430467d4f5182e5d0dcd9f86f3d0dc759c0f4b",
+    "_client/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "_client/jev.py": "0babcd7adfbfd329092dee418679718ff5e281b0a5365ea5479f506fb0aa252e",
+    "_client/types.py": "20e5af7f3f5c65e9e6293a949693f503e54eccc1c9ebade4d6cef0b2639650b1",
+    "source_manifest.json": "1ff430aba1a3cd4a194cdfb278701457c963bee33dc66137fd7b024b56007bfe",
+    "requirements.txt": "04e5e1864860ac6704d61b27b035525df34ef47465f180ea303ea95a6c85ecef"
+  },
+  "real_model_inference_performed": false,
+  "live_jev_calls": 0,
+  "gpu_allocations": 0,
+  "new_weights": false,
+  "previous_hf_manifest_verified_anonymously": true,
+  "limits": [
+    "The research paper has separate new studies; this package-maintenance validation does not repeat them.",
+    "Historical model/provider receipts remain preserved; offline tests are not fresh numerical or quality validation."
+  ],
+  "validated_source_commit": "c0e4c0335be7832a1535a2d8da71105c4d72e5e5",
+  "validated_source_tree": "ec3443dcde2b9bda93d997797a1701f5b1d83f57",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Linux-6.8.0-1066-aws-x86_64-with-glibc2.35"
+  },
+  "checks": {
+    "sync": {
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--extra",
+        "dev"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ab27633d33d76d72a2a564a8a59c9e1a44225651934ff86ce81d303096c70f90"
+    },
+    "guidance": {
+      "command": [
+        "uv",
+        "run",
+        "--no-sync",
+        "python",
+        "scripts/check_ai_docs.py"
+      ],
+      "exit_code": 0,
+      "log_sha256": "6631256ff402b68d86b7a5798fb48fb80e448ba004c789c0514347eabb897319"
+    },
+    "lint": {
+      "command": [
+        "uv",
+        "run",
+        "--no-sync",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "format": {
+      "command": [
+        "uv",
+        "run",
+        "--no-sync",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "log_sha256": "69425d6cd8235e1a4113d4eb545910ff06d23718d998267edd863b32474e9173"
+    },
+    "full-tests": {
+      "command": [
+        "uv",
+        "run",
+        "--no-sync",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d335a9fa94962038709f42559b4faff900e787adfbed116e505e16e73b63a980"
+    },
+    "release-tests": {
+      "command": [
+        "uv",
+        "run",
+        "--no-sync",
+        "pytest",
+        "-q",
+        "tests/release/test_sampling_runner.py"
+      ],
+      "exit_code": 0,
+      "log_sha256": "916b28f21537e3fe1f07e02260a71499f578b5df3119bdd91570d10e5969ce9b"
+    },
+    "artifact": {
+      "command": [
+        "uv",
+        "run",
+        "--no-sync",
+        "python",
+        "releases/granite-jev-1b-sampling/run_sampling.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "log_sha256": "084bd86832aaf703107d020bedbb4527059d239f905065d22c50dce6021c82d7"
+    },
+    "build": {
+      "command": [
+        "uv",
+        "build"
+      ],
+      "exit_code": 0,
+      "log_sha256": "27692f94503cde9840c972a63859570f8fe70e0577f4cc6f6174d06eac8a644e"
+    }
+  },
+  "tests": {
+    "core": {
+      "passed": 1704,
+      "skipped": 179
+    },
+    "release": {
+      "passed": 75,
+      "skipped": 15
+    },
+    "skip_scope": "Optional ML-dependency tests are not exercised by the locked core environment."
+  },
+  "receipt_scope": "Checks were executed on the exact documentation candidate before adding this result receipt and regenerating bundle checksums; the resulting final commit receives a separate exact-tree release gate."
+}

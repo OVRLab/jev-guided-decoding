@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "dtype": "float32",
+  "authored_example": true,
+  "full_solve": true,
+  "native_generated_tokens": 43,
+  "sample_generated_tokens": 45,
+  "exact_selected_tokens": true,
+  "jev_called": true,
+  "action": "native",
+  "jev_usage": {
+    "model": "jev-1.13.0",
+    "input_tokens": 638,
+    "output_tokens": 40,
+    "seconds": 0.15974755899515003
+  },
+  "artifact_manifest_sha256": "1955cea3f1b98e348c1dd14a3b6c937359a10a917920cfa3e7530e612472b77b",
+  "elapsed_seconds": 23.15002081397688,
+  "quality_claim": false
+}

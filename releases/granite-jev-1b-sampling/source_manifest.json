@@ -1,0 +1,9 @@
+{
+  "source_commit": "55e4d0b",
+  "derivation": "AST extraction of named frozen functions; remove unused adapter argument, guard and scope; no arithmetic/token-loop changes",
+  "files": {
+    "research/iterations/adaptive_attention/attention.py": "0ca7af39394a1134c172f4f739fe14b718bdedf7c154278ea072cf1c79b31014",
+    "research/iterations/musr_transfer/runtime.py": "149209bfde61bb394ad4f1761c8a6b1a556cdae831d52233f7c443a0dc648588",
+    "research/iterations/open_ended_attribution/runtime.py": "8347df36e6603be35a706ba40f1999c452dc38ea1b38ce01e5d2ea145009e4bb"
+  }
+}
